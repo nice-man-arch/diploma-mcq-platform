@@ -108,21 +108,36 @@ def extract_memory_tip(question, explanation, answer, options):
 
 def determine_difficulty(q_text, explanation, options):
     text = (q_text + " " + explanation).lower()
-    
+    q_lower = q_text.lower()
+
     # 1. Hard: Any numerical calculations, formulas with exponents/fractions, conversions
-    has_math = any(c in q_text for c in ["=", "×", "·", "√", "^", "calculate", "convert", "magnitude of", "expanded formula", "what will be", "evaluate"])
-    has_numbers = bool(re.search(r'\d+\s*(m/s|cm|mm|n|c|j|w|hz|v|k|ohms?|dyne|erg|kg)', text))
-    has_complex_dim = bool(re.search(r'\[m\^?\d*\s*l\^?\d*\s*t\^?\d*\]', text))
-    
-    if has_math or has_numbers or has_complex_dim or "cross product" in text or "stopping potential" in text or "fourier" in text or "young's modulus" in text:
+    has_math = any(c in q_text for c in ["=", "×", "·", "√", "^", "calculate", "convert", "magnitude of", "expanded formula", "what will be", "evaluate", "ratio of", "percentage error", "derive"])
+    has_numbers = bool(re.search(r'\d+\s*(m/s|cm|mm|nm|μm|n|c|j|w|hz|v|k|ohms?|dyne|erg|kg|g|ml|l|mol|atm|pa|bar|°c|°f|a|ma)\b', text))
+    has_complex_dim = bool(re.search(r'\[m\^?\d*\s*l\^?\d*\s*t\^?\d*', text))
+    hard_keywords = ["cross product", "dot product", "stopping potential", "fourier", "young's modulus", "reynolds", "bernoulli", "faraday", "nernst", "kirchhoff", "wheatstone", "doppler", "photoelectric", "work function", "de broglie", "snell's law", "refractive index of", "critical angle", "least count", "vernier", "screw gauge", "dimensional formula"]
+
+    if has_math or has_numbers or has_complex_dim or any(k in q_lower for k in hard_keywords):
         return "hard"
-        
-    # 2. Easy: Short simple definitions, standard SI units, historical names, simple yes/no
-    is_short = len(q_text.split()) <= 15
-    easy_keywords = ["what is the si unit", "symbol used", "is called", "is known as", "termed as", "example of a physical", "what does the word", "invented by", "which instrument is", "human audibility"]
-    if any(k in text for k in easy_keywords) and is_short:
+
+    # 2. Easy: Short simple definitions, standard SI units, historical names, simple recall
+    word_count = len(q_text.split())
+    easy_patterns = [
+        "si unit", "unit of", "which unit", "base unit", "fundamental unit", "derived unit", "cgs unit", "mks unit",
+        "symbol", "is called", "is known as", "termed as", "defined as", "refers to",
+        "which of the following is a", "which of the following is an", "example of",
+        "how many", "invented by", "discovered by", "proposed by", "who gave", "who formulated",
+        "which instrument", "device used to", "measured by", "measured using", "used to measure",
+        "full form", "stands for", "abbreviation", "what does the word",
+        "audibility", "audible", "freezing point", "boiling point", "melting point",
+        "formula of", "chemical formula", "valency", "atomic number", "ph of", "ph value",
+        "good conductor", "bad conductor", "insulator", "scalar quantity", "vector quantity", "physical quantity",
+        "prefix", "standard value", "speed of light", "acceleration due to gravity"
+    ]
+    if word_count <= 18 and any(p in q_lower for p in easy_patterns):
         return "easy"
-        
+    if word_count <= 11 and not any(c.isdigit() for c in q_text):
+        return "easy"
+
     return "normal"
 
 def generate_challenger_distractors(q_text, options, answer_key):

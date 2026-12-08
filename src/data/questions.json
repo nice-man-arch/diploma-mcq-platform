@@ -21,7 +21,7 @@
     "answer": "C",
     "correctText": "Mass",
     "explanation": "Mass is measurable; happiness, fever (a state) and sadness are not physical quantities.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Mass is measurable."
   },
   {
@@ -46,7 +46,7 @@
     "answer": "B",
     "correctText": "Fundamental Quantities",
     "explanation": "Fundamental quantities are independent of other quantities.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Fundamental quantities are independent of other quantities."
   },
   {
@@ -71,7 +71,7 @@
     "answer": "C",
     "correctText": "Velocity",
     "explanation": "Velocity = length/time, so it is derived.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Velocity = length/time, so it is derived."
   },
   {
@@ -96,7 +96,7 @@
     "answer": "B",
     "correctText": "7",
     "explanation": "SI has 7 base units.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: SI has 7 base units."
   },
   {
@@ -146,7 +146,7 @@
     "answer": "B",
     "correctText": "Plane angle",
     "explanation": "The radian measures plane angle. ",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: The radian measures plane angle."
   },
   {
@@ -171,7 +171,7 @@
     "answer": "B",
     "correctText": "Steradian",
     "explanation": "Steradian measures solid angle.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Steradian measures solid angle."
   },
   {
@@ -196,7 +196,7 @@
     "answer": "C",
     "correctText": "Centimetre, Gram, Second",
     "explanation": "CGS = centimetre, gram, second.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: CGS = centimetre, gram, second."
   },
   {
@@ -221,7 +221,7 @@
     "answer": "C",
     "correctText": "Kilogram",
     "explanation": "MKS mass unit is the kilogram.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: MKS mass unit is the kilogram."
   },
   {
@@ -246,7 +246,7 @@
     "answer": "C",
     "correctText": "Magnitude x Unit (n x u)",
     "explanation": "A measurement = magnitude × unit (n × u).",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: A measurement = magnitude × unit (n × u)."
   },
   {
@@ -346,7 +346,7 @@
     "answer": "C",
     "correctText": "Sevres near Paris, France",
     "explanation": "The prototype kilogram is kept at Sevres near Paris.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: The prototype kilogram is kept at Sevres near Paris."
   },
   {
@@ -371,7 +371,7 @@
     "answer": "B",
     "correctText": "Cesium-133",
     "explanation": "133 — The second is defined by Cesium-133 radiation frequency.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Heat Modes: Conduction = Solid particle vibration | Convection = Fluid bulk movement | Radiation = EM waves through vacuum."
   },
   {
@@ -396,7 +396,7 @@
     "answer": "C",
     "correctText": "Kelvin",
     "explanation": "Kelvin is the SI unit of temperature.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Kelvin is the SI unit of temperature."
   },
   {
@@ -471,7 +471,7 @@
     "answer": "C",
     "correctText": "Kilogram",
     "explanation": "Kilogram is a base unit; the others are derived.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Kilogram is a base unit."
   },
   {
@@ -521,7 +521,7 @@
     "answer": "B",
     "correctText": "10^6",
     "explanation": "Mega = 10^6.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Dimensional check: Write base equation first, then express in [M], [L], and [T]."
   },
   {
@@ -546,7 +546,7 @@
     "answer": "A",
     "correctText": "n, 10^-9",
     "explanation": "9 — Nano = 10^-9, symbol n.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Dimensional check: Write base equation first, then express in [M], [L], and [T]."
   },
   {
@@ -596,7 +596,7 @@
     "answer": "B",
     "correctText": "10^-8 m",
     "explanation": "8 m — A virus is about 10^-8 m.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Dimensional check: Write base equation first, then express in [M], [L], and [T]."
   },
   {
@@ -646,7 +646,7 @@
     "answer": "B",
     "correctText": "10^9",
     "explanation": "Giga = 10^9.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Dimensional check: Write base equation first, then express in [M], [L], and [T]."
   },
   {
@@ -671,7 +671,7 @@
     "answer": "B",
     "correctText": "10^-15 m",
     "explanation": "15 m — A proton is about 10^-15 m.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Dimensional check: Write base equation first, then express in [M], [L], and [T]."
   },
   {
@@ -696,7 +696,7 @@
     "answer": "B",
     "correctText": "10^-12",
     "explanation": "12 — Pico = 10^-12. ",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Dimensional check: Write base equation first, then express in [M], [L], and [T]."
   },
   {
@@ -771,7 +771,7 @@
     "answer": "B",
     "correctText": "Dimensions",
     "explanation": "Dimensions describe the nature of a quantity.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Dimensions describe the nature of a quantity."
   },
   {
@@ -821,7 +821,7 @@
     "answer": "B",
     "correctText": "[M^0 L^3 T^0]",
     "explanation": "Volume = L^3.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Dimensional check: Write base equation first, then express in [M], [L], and [T]."
   },
   {
@@ -846,7 +846,7 @@
     "answer": "B",
     "correctText": "[M L T^-2]",
     "explanation": "2] — F = ma gives [M L T^-2].",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Memory Rule: Force = Mass × Acc = [M] × [L T⁻²] = [M L T⁻²]."
   },
   {
@@ -871,7 +871,7 @@
     "answer": "B",
     "correctText": "[M L^2 T^-2]",
     "explanation": "2] — Energy = force × distance = [M L^2 T^-2]. ",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Memory Rule: Work = Force × Dist = [M L T⁻²] × [L] = [M L² T⁻²]."
   },
   {
@@ -921,7 +921,7 @@
     "answer": "C",
     "correctText": "Relative Density",
     "explanation": "Relative density is a ratio, so dimensionless.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Rule: Ratios of identical quantities (Relative Density, Strain, Refractive Index) are Dimensionless [M⁰ L⁰ T⁰]."
   },
   {
@@ -946,7 +946,7 @@
     "answer": "C",
     "correctText": "Dimensional Constant",
     "explanation": "G has dimensions but a fixed value.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: G has dimensions but a fixed value."
   },
   {
@@ -996,7 +996,7 @@
     "answer": "C",
     "correctText": "[I]",
     "explanation": "Current is written [I] (some books use [A]); [I] is the standard symbol.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Dimensional check: Write base equation first, then express in [M], [L], and [T]."
   },
   {
@@ -1021,7 +1021,7 @@
     "answer": "B",
     "correctText": "[M^0 L^2 T^0]",
     "explanation": "Area = L^2.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Dimensional check: Write base equation first, then express in [M], [L], and [T]."
   },
   {
@@ -1046,7 +1046,7 @@
     "answer": "A",
     "correctText": "[M L^-1 T^0]",
     "explanation": "1 T^0] — Mass/length = [M L^-1].",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Dimensional check: Write base equation first, then express in [M], [L], and [T]."
   },
   {
@@ -1071,7 +1071,7 @@
     "answer": "B",
     "correctText": "[M L^-3 T^0]",
     "explanation": "3 T^0] — Mass/volume = [M L^-3]. ",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Dimensional check: Write base equation first, then express in [M], [L], and [T]."
   },
   {
@@ -1096,7 +1096,7 @@
     "answer": "B",
     "correctText": "[M^0 L^0 T^-1]",
     "explanation": "1] — Frequency = 1/time = [T^-1].",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Memory Rule: Frequency = 1/Time = [T⁻¹] (dimensions: [M⁰ L⁰ T⁻¹])."
   },
   {
@@ -1121,7 +1121,7 @@
     "answer": "B",
     "correctText": "[M^0 L^1 T^-1]",
     "explanation": "1] — Speed and velocity = [L T^-1].",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Dimensional check: Write base equation first, then express in [M], [L], and [T]."
   },
   {
@@ -1146,7 +1146,7 @@
     "answer": "B",
     "correctText": "[M^0 L^1 T^-2]",
     "explanation": "2] — Acceleration = [L T^-2].",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Rule: Ratios of identical quantities (Relative Density, Strain, Refractive Index) are Dimensionless [M⁰ L⁰ T⁰]."
   },
   {
@@ -1171,7 +1171,7 @@
     "answer": "B",
     "correctText": "[M L T^-1]",
     "explanation": "1] — Momentum = mv = [M L T^-1].",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Memory Rule: Momentum & Impulse share [M L T⁻¹] (p = mv, J = F·t)."
   },
   {
@@ -1196,7 +1196,7 @@
     "answer": "B",
     "correctText": "[M L^2 T^-3]",
     "explanation": "3] — Power = work/time = [M L^2 T^-3].",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Memory Rule: Power = Work / Time = [M L² T⁻²] / [T] = [M L² T⁻³]."
   },
   {
@@ -1221,7 +1221,7 @@
     "answer": "B",
     "correctText": "Energy Density",
     "explanation": "Pressure = force/area = energy per unit volume.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Memory Rule: Force = Mass × Acc = [M] × [L T⁻²] = [M L T⁻²]."
   },
   {
@@ -1246,7 +1246,7 @@
     "answer": "B",
     "correctText": "Impulse and Momentum",
     "explanation": "Impulse (F·t) and momentum both have [M L T^-1].",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Dimensional check: Write base equation first, then express in [M], [L], and [T]."
   },
   {
@@ -1271,7 +1271,7 @@
     "answer": "B",
     "correctText": "Angular Momentum",
     "explanation": "h = E/ν, which has the dimensions of angular momentum. ",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Dimensional check: Write base equation first, then express in [M], [L], and [T]."
   },
   {
@@ -1296,7 +1296,7 @@
     "answer": "B",
     "correctText": "Dimensional Equation",
     "explanation": "Equating a quantity to its dimensional formula gives a dimensional equation.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Dimensional check: Write base equation first, then express in [M], [L], and [T]."
   },
   {
@@ -1346,7 +1346,7 @@
     "answer": "B",
     "correctText": "They have different dimensional formulae",
     "explanation": "Force [MLT^-2] and momentum [MLT^-1] differ in dimensions.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Core Principle: Force [MLT^-2] and momentum [MLT^-1] differ in dimensions."
   },
   {
@@ -1371,7 +1371,7 @@
     "answer": "B",
     "correctText": "Wrong/Incorrect",
     "explanation": "Failing the dimensional test proves the equation wrong.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Dimensional check: Write base equation first, then express in [M], [L], and [T]."
   },
   {
@@ -1396,7 +1396,7 @@
     "answer": "B",
     "correctText": "Need not be actually an exact equation",
     "explanation": "Dimensional correctness does not guarantee exactness (constants are not checked).",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Dimensional check: Write base equation first, then express in [M], [L], and [T]."
   },
   {
@@ -1596,7 +1596,7 @@
     "answer": "C",
     "correctText": "Individual bias, careless observation, or improper setting of the apparatus by the observer",
     "explanation": "Individual bias, careless observation, or improper setting of the apparatus by the observer — Personal errors come from the observer's bias or carelessness.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Individual bias, careless observation, or improper setting of the apparatus by the observer — Personal errors come from the observer's bias or carelessness."
   },
   {
@@ -1696,7 +1696,7 @@
     "answer": "B",
     "correctText": "Mean absolute error to the mean value",
     "explanation": "Relative error = mean absolute error / mean value.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Core Principle: Relative error = mean absolute error / mean value."
   },
   {
@@ -1721,7 +1721,7 @@
     "answer": "C",
     "correctText": "Percentage error",
     "explanation": "Relative error × 100 is the percentage error.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Relative error × 100 is the percentage error."
   },
   {
@@ -1771,7 +1771,7 @@
     "answer": "C",
     "correctText": "Always significant",
     "explanation": "Non-zero digits are always significant.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Non-zero digits are always significant."
   },
   {
@@ -1796,7 +1796,7 @@
     "answer": "B",
     "correctText": "One",
     "explanation": "50000 has one significant figure (trailing zeros not counted). ",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: 50000 has one significant figure (trailing zeros not counted)."
   },
   {
@@ -1846,7 +1846,7 @@
     "answer": "C",
     "correctText": "Four",
     "explanation": "Zeros between non-zero digits count, so 1002 has four.",
-    "difficulty": "hard",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Zeros between non-zero digits count, so 1002 has four."
   },
   {
@@ -2071,7 +2071,7 @@
     "answer": "B",
     "correctText": "Height of terrestrial objects",
     "explanation": "Dhanur Yantra was used to measure heights of terrestrial objects.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Dhanur Yantra was used to measure heights of terrestrial objects."
   },
   {
@@ -2121,7 +2121,7 @@
     "answer": "B",
     "correctText": "Determining hour angle and time by using the Sun's altitude",
     "explanation": "Phalaka Yantra gave hour angle/time from the Sun's altitude.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Phalaka Yantra gave hour angle/time from the Sun's altitude."
   },
   {
@@ -2171,7 +2171,7 @@
     "answer": "A",
     "correctText": "Using an instrument with higher/finer resolution",
     "explanation": "A finer-resolution instrument reduces least-count error.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Core Principle: A finer-resolution instrument reduces least-count error."
   },
   {
@@ -2196,7 +2196,7 @@
     "answer": "B",
     "correctText": "Systematic/Instrumental error",
     "explanation": "Zero error is an instrumental (systematic) error.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Core Principle: Zero error is an instrumental (systematic) error."
   },
   {
@@ -2221,7 +2221,7 @@
     "answer": "B",
     "correctText": "Two",
     "explanation": "6700 without a decimal point has two significant figures.",
-    "difficulty": "hard",
+    "difficulty": "normal",
     "memoryTip": "💡 Core Principle: 6700 without a decimal point has two significant figures."
   },
   {
@@ -2296,7 +2296,7 @@
     "answer": "C",
     "correctText": "Mass",
     "explanation": "Mass has magnitude only, so it is scalar.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Mass has magnitude only, so it is scalar."
   },
   {
@@ -2346,7 +2346,7 @@
     "answer": "D",
     "correctText": "Displacement",
     "explanation": "Displacement is a vector.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Displacement is a vector."
   },
   {
@@ -2496,7 +2496,7 @@
     "answer": "B",
     "correctText": "Same magnitude but points in the exact opposite direction",
     "explanation": "The negative vector has equal magnitude and opposite direction. ",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: The negative vector has equal magnitude and opposite direction."
   },
   {
@@ -2571,7 +2571,7 @@
     "answer": "B",
     "correctText": "Co-planar vectors",
     "explanation": "planar vectors — Vectors in the same plane are co-planar.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: planar vectors — Vectors in the same plane are co-planar."
   },
   {
@@ -2646,7 +2646,7 @@
     "answer": "B",
     "correctText": "It has no dimension and no unit",
     "explanation": "A unit vector is dimensionless and unitless.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Dimensional check: Write base equation first, then express in [M], [L], and [T]."
   },
   {
@@ -2746,7 +2746,7 @@
     "answer": "B",
     "correctText": "Localized vector",
     "explanation": "When the point of application matters, it is a localized vector.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: When the point of application matters, it is a localized vector."
   },
   {
@@ -2796,7 +2796,7 @@
     "answer": "B",
     "correctText": "A + B = B + A",
     "explanation": "A + B = B + A is commutativity.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: A + B = B + A is commutativity."
   },
   {
@@ -2821,7 +2821,7 @@
     "answer": "B",
     "correctText": "(A + B) + C = A + (B + C)",
     "explanation": "(A + B) + C = A + (B + C) is associativity.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: (A + B) + C = A + (B + C) is associativity."
   },
   {
@@ -2871,7 +2871,7 @@
     "answer": "C",
     "correctText": "The negative vector of B (-B)",
     "explanation": "B) — A − B = A + (−B).",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: B) — A − B = A + (−B)."
   },
   {
@@ -3046,7 +3046,7 @@
     "answer": "C",
     "correctText": "Work done",
     "explanation": "Work = F · d.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Work = F · d."
   },
   {
@@ -3096,7 +3096,7 @@
     "answer": "A",
     "correctText": "cos θ = (A · B) / (|A||B|)",
     "explanation": "From A · B = |A||B| cosθ, cosθ = A·B / (|A||B|).",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Dot Product: A · B = |A||B| cos θ. When perpendicular (90°), cos 90° = 0 → A · B = 0!"
   },
   {
@@ -3196,7 +3196,7 @@
     "answer": "C",
     "correctText": "The vectors are perpendicular to each other",
     "explanation": "Zero dot product of non-zero vectors means perpendicular. ",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Dot Product: A · B = |A||B| cos θ. When perpendicular (90°), cos 90° = 0 → A · B = 0!"
   },
   {
@@ -4121,7 +4121,7 @@
     "answer": "A",
     "correctText": "[MT⁻¹]",
     "explanation": "[MLT^-2]/[LT^-1] = [MT^-1].",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Memory Rule: Force = Mass × Acc = [M] × [L T⁻²] = [M L T⁻²]."
   },
   {
@@ -4396,7 +4396,7 @@
     "answer": "B",
     "correctText": "One",
     "explanation": "50000 has one significant figure.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: 50000 has one significant figure."
   },
   {
@@ -4446,7 +4446,7 @@
     "answer": "B",
     "correctText": "Two",
     "explanation": "89 has two.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: 89 has two."
   },
   {
@@ -4496,7 +4496,7 @@
     "answer": "B",
     "correctText": "Two",
     "explanation": "6700 has two.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: 6700 has two."
   },
   {
@@ -4571,7 +4571,7 @@
     "answer": "C",
     "correctText": "Five",
     "explanation": "4.9210 has five.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: 4."
   },
   {
@@ -5171,7 +5171,7 @@
     "answer": "C",
     "correctText": "Obtuse angle (> 90°)",
     "explanation": "A negative dot product means cosθ < 0, i.e. an obtuse angle. ",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Dot Product: A · B = |A||B| cos θ. When perpendicular (90°), cos 90° = 0 → A · B = 0!"
   },
   {
@@ -5196,7 +5196,7 @@
     "answer": "C",
     "correctText": "Chakra Yantra",
     "explanation": "Chakra Yantra was used for angular marking of land and city positions.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Chakra Yantra was used for angular marking of land and city positions."
   },
   {
@@ -5321,7 +5321,7 @@
     "answer": "C",
     "correctText": "Dimensionally consistent, but not necessarily physically true",
     "explanation": "Dimensional correctness does not make an equation physically true. ",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Dimensional check: Write base equation first, then express in [M], [L], and [T]."
   },
   {
@@ -5471,7 +5471,7 @@
     "answer": "A",
     "correctText": "Relative Density",
     "explanation": "Relative density varies but has no dimensions.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Dimensional check: Write base equation first, then express in [M], [L], and [T]."
   },
   {
@@ -5521,7 +5521,7 @@
     "answer": "B",
     "correctText": "Relative Density",
     "explanation": "Density of a substance / density of water is relative density.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Core Principle: Density of a substance / density of water is relative density."
   },
   {
@@ -5571,7 +5571,7 @@
     "answer": "A",
     "correctText": "[M^-1 L^3 T^0]",
     "explanation": "1 L^3 T^0] — Specific volume = 1/density = [M^-1 L^3].",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Dimensional check: Write base equation first, then express in [M], [L], and [T]."
   },
   {
@@ -5621,7 +5621,7 @@
     "answer": "B",
     "correctText": "[M^0 L^0 T^1]",
     "explanation": "Time period has the dimension [T].",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Memory Rule: Frequency = 1/Time = [T⁻¹] (dimensions: [M⁰ L⁰ T⁻¹])."
   },
   {
@@ -5646,7 +5646,7 @@
     "answer": "B",
     "correctText": "[M^0 L^0 T^-1]",
     "explanation": "1] — Frequency = [T^-1].",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Memory Rule: Frequency = 1/Time = [T⁻¹] (dimensions: [M⁰ L⁰ T⁻¹])."
   },
   {
@@ -5671,7 +5671,7 @@
     "answer": "B",
     "correctText": "[M^0 L^0 T^-1]",
     "explanation": "1] — (L T^-1)/L = [T^-1]. ",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Dimensional check: Write base equation first, then express in [M], [L], and [T]."
   },
   {
@@ -5696,7 +5696,7 @@
     "answer": "B",
     "correctText": "[M^0 L^1 T^-2]",
     "explanation": "2] — g has [L T^-2].",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Dimensional check: Write base equation first, then express in [M], [L], and [T]."
   },
   {
@@ -5771,7 +5771,7 @@
     "answer": "B",
     "correctText": "[M^0 L^2 T^-2]",
     "explanation": "2] — Energy per unit mass = [L² T^-2].",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Memory Rule: Work = Force × Dist = [M L T⁻²] × [L] = [M L² T⁻²]."
   },
   {
@@ -5896,7 +5896,7 @@
     "answer": "C",
     "correctText": "Planck's Constant",
     "explanation": "Planck's constant has the dimensions of angular momentum.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Memory Rule: Momentum & Impulse share [M L T⁻¹] (p = mv, J = F·t)."
   },
   {
@@ -6021,7 +6021,7 @@
     "answer": "C",
     "correctText": "Least Count",
     "explanation": "The smallest measurable value is the least count.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: The smallest measurable value is the least count."
   },
   {
@@ -6096,7 +6096,7 @@
     "answer": "B",
     "correctText": "Ratio of the mean absolute error to the mean value of the quantity",
     "explanation": "Relative error = mean absolute error / mean value.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Relative error = mean absolute error / mean value."
   },
   {
@@ -6346,7 +6346,7 @@
     "answer": "B",
     "correctText": "Determining the hour angle and time by using the Sun's altitude",
     "explanation": "Phalaka Yantra gave hour angle and time from the Sun's altitude.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Phalaka Yantra gave hour angle and time from the Sun's altitude."
   },
   {
@@ -6471,7 +6471,7 @@
     "answer": "B",
     "correctText": "Bold face type",
     "explanation": "Vectors are printed in bold face.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Vectors are printed in bold face."
   },
   {
@@ -6646,7 +6646,7 @@
     "answer": "C",
     "correctText": "The same magnitude and the same direction",
     "explanation": "Equal vectors need the same magnitude and direction. ",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Equal vectors need the same magnitude and direction."
   },
   {
@@ -6821,7 +6821,7 @@
     "answer": "B",
     "correctText": "Co-terminal vectors",
     "explanation": "terminal vectors — Vectors ending at one point are co-terminal.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: terminal vectors — Vectors ending at one point are co-terminal."
   },
   {
@@ -6896,7 +6896,7 @@
     "answer": "A",
     "correctText": "A vector with a magnitude of one pointing in a specific direction",
     "explanation": "A unit vector has magnitude 1 and shows a direction.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Unit Vector: Â = A / |A|. Has magnitude exactly 1, but has NO physical unit and NO dimension."
   },
   {
@@ -7371,7 +7371,7 @@
     "answer": "B",
     "correctText": "A · B = |A||B| cos θ",
     "explanation": "A · B = |A||B| cosθ.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Dot Product: A · B = |A||B| cos θ. When perpendicular (90°), cos 90° = 0 → A · B = 0!"
   },
   {
@@ -7396,7 +7396,7 @@
     "answer": "B",
     "correctText": "î · î = 1 and î · ĵ = 0",
     "explanation": "î·î = 1 and î·ĵ = 0.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Dot Product: A · B = |A||B| cos θ. When perpendicular (90°), cos 90° = 0 → A · B = 0!"
   },
   {
@@ -7496,7 +7496,7 @@
     "answer": "B",
     "correctText": "Negative",
     "explanation": "An electron carries negative charge.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: An electron carries negative charge."
   },
   {
@@ -7521,7 +7521,7 @@
     "answer": "C",
     "correctText": "Friction",
     "explanation": "Rubbing glass with silk is charging by friction.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Rubbing glass with silk is charging by friction."
   },
   {
@@ -7846,7 +7846,7 @@
     "answer": "B",
     "correctText": "8.854 × 10^-12 C² N^-1 m^-2",
     "explanation": "12 C² N^-1 m^-2 — ε₀ = 8.854 × 10^-12 C² N^-1 m^-2.",
-    "difficulty": "hard",
+    "difficulty": "easy",
     "memoryTip": "💡 Dimensional check: Write base equation first, then express in [M], [L], and [T]."
   },
   {
@@ -7871,7 +7871,7 @@
     "answer": "B",
     "correctText": "Dielectric constant",
     "explanation": "ε/ε₀ is the dielectric constant (relative permittivity).",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Core Principle: ε/ε₀ is the dielectric constant (relative permittivity)."
   },
   {
@@ -8571,7 +8571,7 @@
     "answer": "B",
     "correctText": "Stat volt",
     "explanation": "The cgs unit is the statvolt.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: The cgs unit is the statvolt."
   },
   {
@@ -8646,7 +8646,7 @@
     "answer": "B",
     "correctText": "Field lines can pass through an insulator",
     "explanation": "Field lines pass through insulators.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Field lines pass through insulators."
   },
   {
@@ -8746,7 +8746,7 @@
     "answer": "C",
     "correctText": "B",
     "explanation": "B denotes the magnetic field (flux density).",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: B denotes the magnetic field (flux density)."
   },
   {
@@ -8771,7 +8771,7 @@
     "answer": "C",
     "correctText": "Tesla",
     "explanation": "The SI unit of B is the tesla.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: The SI unit of B is the tesla."
   },
   {
@@ -8796,7 +8796,7 @@
     "answer": "D",
     "correctText": "Tesla",
     "explanation": "T stands for tesla. ",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: T stands for tesla."
   },
   {
@@ -8821,7 +8821,7 @@
     "answer": "B",
     "correctText": "A permanent magnet or a current-carrying wire",
     "explanation": "carrying wire — Magnets and current-carrying wires produce magnetic fields.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: carrying wire — Magnets and current-carrying wires produce magnetic fields."
   },
   {
@@ -8896,7 +8896,7 @@
     "answer": "B",
     "correctText": "Magnetizing force or Auxiliary Magnetic field",
     "explanation": "H is the magnetizing force (auxiliary field).",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: H is the magnetizing force (auxiliary field)."
   },
   {
@@ -8921,7 +8921,7 @@
     "answer": "C",
     "correctText": "Amperes/meter (A/m)",
     "explanation": "H is measured in A/m.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: H is measured in A/m."
   },
   {
@@ -8971,7 +8971,7 @@
     "answer": "B",
     "correctText": "South pole to North pole",
     "explanation": "Inside a magnet, lines go from S to N. ",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Inside a magnet, lines go from S to N."
   },
   {
@@ -8996,7 +8996,7 @@
     "answer": "B",
     "correctText": "Concentric circles",
     "explanation": "The field around a straight wire forms concentric circles.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: The field around a straight wire forms concentric circles."
   },
   {
@@ -9096,7 +9096,7 @@
     "answer": "B",
     "correctText": "Scalar (dot) product between magnetic flux density B and area vector A",
     "explanation": "Φ = B · A, a scalar product.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Φ = B · A, a scalar product."
   },
   {
@@ -9121,7 +9121,7 @@
     "answer": "C",
     "correctText": "Φ = B · A = BA cos(φ)",
     "explanation": "Φ = BA cosφ.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Φ = BA cosφ."
   },
   {
@@ -9171,7 +9171,7 @@
     "answer": "B",
     "correctText": "Scalar quantity",
     "explanation": "Flux is a scalar.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Flux is a scalar."
   },
   {
@@ -9221,7 +9221,7 @@
     "answer": "B",
     "correctText": "1 Tesla · meter squared (T·m²)",
     "explanation": "1 Wb = 1 T·m².",
-    "difficulty": "hard",
+    "difficulty": "normal",
     "memoryTip": "💡 Core Principle: 1 Wb = 1 T·m²."
   },
   {
@@ -9346,7 +9346,7 @@
     "answer": "A",
     "correctText": "0.05 Wb",
     "explanation": "Φ = 2.5 × 0.02 = 0.05 Wb.",
-    "difficulty": "hard",
+    "difficulty": "normal",
     "memoryTip": "💡 Core Principle: Φ = 2."
   },
   {
@@ -9396,7 +9396,7 @@
     "answer": "B",
     "correctText": "Electric current",
     "explanation": "Rate of flow of charge is current.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Rate of flow of charge is current."
   },
   {
@@ -9471,7 +9471,7 @@
     "answer": "C",
     "correctText": "Ampere (A)",
     "explanation": "The ampere is the unit of current.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: The ampere is the unit of current."
   },
   {
@@ -9571,7 +9571,7 @@
     "answer": "C",
     "correctText": "Steady current",
     "explanation": "Constant current is steady current.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Constant current is steady current."
   },
   {
@@ -9596,7 +9596,7 @@
     "answer": "B",
     "correctText": "Alternating current (AC)",
     "explanation": "A current that varies and reverses periodically is AC.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: A current that varies and reverses periodically is AC."
   },
   {
@@ -9646,7 +9646,7 @@
     "answer": "C",
     "correctText": "Very low resistance",
     "explanation": "An ideal ammeter has very low resistance.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Ammeter Hack: Moving coil galvanometer + LOW shunt resistor in PARALLEL."
   },
   {
@@ -9721,7 +9721,7 @@
     "answer": "C",
     "correctText": "Volt (V)",
     "explanation": "The volt is the unit.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: The volt is the unit."
   },
   {
@@ -9771,7 +9771,7 @@
     "answer": "B",
     "correctText": "Voltmeter",
     "explanation": "A voltmeter measures potential difference, connected in parallel.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: A voltmeter measures potential difference, connected in parallel."
   },
   {
@@ -9971,7 +9971,7 @@
     "answer": "A",
     "correctText": "Georg Simon Ohm",
     "explanation": "Georg Simon Ohm formulated the law in 1827.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Georg Simon Ohm formulated the law in 1827."
   },
   {
@@ -9996,7 +9996,7 @@
     "answer": "B",
     "correctText": "V = I R",
     "explanation": "V = IR.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 The Ohm's Triangle: V = I × R (Voltage = Current × Resistance; R = V/I)."
   },
   {
@@ -10446,7 +10446,7 @@
     "answer": "C",
     "correctText": "It increases four times",
     "explanation": "R' = ρ(2L)/(A/2) = 4R.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Core Principle: R' = ρ(2L)/(A/2) = 4R."
   },
   {
@@ -10621,7 +10621,7 @@
     "answer": "A",
     "correctText": "Unit length and unit cross-sectional area",
     "explanation": "sectional area — It is the resistance of unit length and unit cross-section.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: sectional area — It is the resistance of unit length and unit cross-section."
   },
   {
@@ -10646,7 +10646,7 @@
     "answer": "B",
     "correctText": "Ohm-metre (Ω·m)",
     "explanation": "metre (Ω·m) — The unit is ohm-metre.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: metre (Ω·m) — The unit is ohm-metre."
   },
   {
@@ -10746,7 +10746,7 @@
     "answer": "B",
     "correctText": "Intrinsic property characteristic of the material",
     "explanation": "Resistivity is intrinsic to the material.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Core Principle: Resistivity is intrinsic to the material."
   },
   {
@@ -10821,7 +10821,7 @@
     "answer": "B",
     "correctText": "Resistance depends on dimensions; resistivity is independent of dimensions",
     "explanation": "",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Quick Recall: Resistance depends on dimensions; resistivity is independent of dimensions."
   },
   {
@@ -11321,7 +11321,7 @@
     "answer": "C",
     "correctText": "Decorative fairy lights used during festivals",
     "explanation": "Festival fairy lights are a series example.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Festival fairy lights are a series example."
   },
   {
@@ -11546,7 +11546,7 @@
     "answer": "A",
     "correctText": "Equal to the sum of individual resistances",
     "explanation": "Series total is the sum.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Series total is the sum."
   },
   {
@@ -11596,7 +11596,7 @@
     "answer": "B",
     "correctText": "Only one single path",
     "explanation": "A series circuit has a single path.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: A series circuit has a single path."
   },
   {
@@ -11671,7 +11671,7 @@
     "answer": "B",
     "correctText": "Detect and measure small magnitudes of electric currents",
     "explanation": "A galvanometer detects small currents. ",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: A galvanometer detects small currents."
   },
   {
@@ -12321,7 +12321,7 @@
     "answer": "C",
     "correctText": "142.86 kcal",
     "explanation": "142,857 cal = 142.86 kcal.",
-    "difficulty": "hard",
+    "difficulty": "normal",
     "memoryTip": "💡 Core Principle: 142,857 cal = 142."
   },
   {
@@ -12421,7 +12421,7 @@
     "answer": "B",
     "correctText": "A disturbance that propagates through space and time with transfer of energy",
     "explanation": "A wave is a disturbance that carries energy through space and time.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Wave Relationship: Velocity = Frequency × Wavelength (v = f · λ)."
   },
   {
@@ -12471,7 +12471,7 @@
     "answer": "D",
     "correctText": "Vacuum",
     "explanation": "Sound needs a medium, so it cannot travel in a vacuum.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Wave Relationship: Velocity = Frequency × Wavelength (v = f · λ)."
   },
   {
@@ -12496,7 +12496,7 @@
     "answer": "B",
     "correctText": "Mechanical waves",
     "explanation": "Mechanical waves need a material medium.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Propagation Rule: Sound is a mechanical wave requiring a material medium; it cannot travel in a vacuum."
   },
   {
@@ -12521,7 +12521,7 @@
     "answer": "B",
     "correctText": "Sound waves",
     "explanation": "Sound is a mechanical wave.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Wave Relationship: Velocity = Frequency × Wavelength (v = f · λ)."
   },
   {
@@ -12546,7 +12546,7 @@
     "answer": "B",
     "correctText": "Electromagnetic waves",
     "explanation": "Electromagnetic waves travel through a vacuum.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Propagation Rule: Sound is a mechanical wave requiring a material medium; it cannot travel in a vacuum."
   },
   {
@@ -12971,7 +12971,7 @@
     "answer": "D",
     "correctText": "Meter per second (m/s)",
     "explanation": "Wave velocity is in m/s.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Wave Relationship: Velocity = Frequency × Wavelength (v = f · λ)."
   },
   {
@@ -13046,7 +13046,7 @@
     "answer": "B",
     "correctText": "Frequency",
     "explanation": "Pitch depends on frequency.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Wave Relationship: Velocity = Frequency × Wavelength (v = f · λ)."
   },
   {
@@ -13071,7 +13071,7 @@
     "answer": "A",
     "correctText": "Higher pitch",
     "explanation": "Higher frequency means higher pitch.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Wave Relationship: Velocity = Frequency × Wavelength (v = f · λ)."
   },
   {
@@ -13096,7 +13096,7 @@
     "answer": "B",
     "correctText": "Amplitude",
     "explanation": "Loudness depends on amplitude.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Wave Relationship: Velocity = Frequency × Wavelength (v = f · λ)."
   },
   {
@@ -13121,7 +13121,7 @@
     "answer": "B",
     "correctText": "Louder",
     "explanation": "Greater amplitude gives louder sound. ",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Wave Relationship: Velocity = Frequency × Wavelength (v = f · λ)."
   },
   {
@@ -13146,7 +13146,7 @@
     "answer": "C",
     "correctText": "Intensity",
     "explanation": "Power per unit area is intensity.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Wave Relationship: Velocity = Frequency × Wavelength (v = f · λ)."
   },
   {
@@ -13171,7 +13171,7 @@
     "answer": "A",
     "correctText": "Watt per square meter (W/m²)",
     "explanation": "Intensity is in W/m².",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Wave Relationship: Velocity = Frequency × Wavelength (v = f · λ)."
   },
   {
@@ -13196,7 +13196,7 @@
     "answer": "B",
     "correctText": "Distance",
     "explanation": "Wave number is wavelengths per unit distance.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Wave Relationship: Velocity = Frequency × Wavelength (v = f · λ)."
   },
   {
@@ -13221,7 +13221,7 @@
     "answer": "C",
     "correctText": "k",
     "explanation": "k denotes wave number.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Wave Relationship: Velocity = Frequency × Wavelength (v = f · λ)."
   },
   {
@@ -13271,7 +13271,7 @@
     "answer": "A",
     "correctText": "Propagation constant",
     "explanation": "Wave number is also called the propagation constant.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Wave Relationship: Velocity = Frequency × Wavelength (v = f · λ)."
   },
   {
@@ -13396,7 +13396,7 @@
     "answer": "A",
     "correctText": "Infrasonic/Seismic waves",
     "explanation": "Earthquakes produce seismic/infrasonic waves.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Wave Relationship: Velocity = Frequency × Wavelength (v = f · λ)."
   },
   {
@@ -13446,7 +13446,7 @@
     "answer": "C",
     "correctText": "They carry energy but no mass",
     "explanation": "EM waves carry energy but no mass.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Wave Relationship: Velocity = Frequency × Wavelength (v = f · λ)."
   },
   {
@@ -13496,7 +13496,7 @@
     "answer": "C",
     "correctText": "Electromagnetic waves",
     "explanation": "Satellites use electromagnetic waves.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Wave Relationship: Velocity = Frequency × Wavelength (v = f · λ)."
   },
   {
@@ -13521,7 +13521,7 @@
     "answer": "C",
     "correctText": "Amplitude",
     "explanation": "Height from the centre line to the crest is amplitude.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Wave Relationship: Velocity = Frequency × Wavelength (v = f · λ)."
   },
   {
@@ -13546,7 +13546,7 @@
     "answer": "B",
     "correctText": "Increases",
     "explanation": "Shorter wavelength means higher frequency, so higher pitch.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Wave Relationship: Velocity = Frequency × Wavelength (v = f · λ)."
   },
   {
@@ -13596,7 +13596,7 @@
     "answer": "A",
     "correctText": "f × T = 1",
     "explanation": "f × T = 1.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: f × T = 1."
   },
   {
@@ -13646,7 +13646,7 @@
     "answer": "C",
     "correctText": "Mechanical waves",
     "explanation": "Sound is mechanical, so it needs a medium. ",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Propagation Rule: Sound is a mechanical wave requiring a material medium; it cannot travel in a vacuum."
   },
   {
@@ -13671,7 +13671,7 @@
     "answer": "B",
     "correctText": "Equilibrium position",
     "explanation": "SHM is back-and-forth motion about the equilibrium position.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: SHM is back-and-forth motion about the equilibrium position."
   },
   {
@@ -13696,7 +13696,7 @@
     "answer": "B",
     "correctText": "Sinusoidal in nature",
     "explanation": "SHM is sinusoidal.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: SHM is sinusoidal."
   },
   {
@@ -13721,7 +13721,7 @@
     "answer": "B",
     "correctText": "Hooke's Law",
     "explanation": "SHM follows Hooke's law.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: SHM follows Hooke's law."
   },
   {
@@ -13846,7 +13846,7 @@
     "answer": "B",
     "correctText": "A simple pendulum with small displacement",
     "explanation": "A simple pendulum with small displacement performs SHM.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: A simple pendulum with small displacement performs SHM."
   },
   {
@@ -13871,7 +13871,7 @@
     "answer": "B",
     "correctText": "Simple Harmonic Motion",
     "explanation": "A vertical spring-mass system performs SHM.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: A vertical spring-mass system performs SHM."
   },
   {
@@ -13946,7 +13946,7 @@
     "answer": "A",
     "correctText": "Angular frequency",
     "explanation": "ω is angular frequency.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: ω is angular frequency."
   },
   {
@@ -13996,7 +13996,7 @@
     "answer": "B",
     "correctText": "Position and direction of motion with respect to mean position",
     "explanation": "Phase gives position and direction of motion. ",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Phase gives position and direction of motion."
   },
   {
@@ -14071,7 +14071,7 @@
     "answer": "C",
     "correctText": "Phase",
     "explanation": "(ωt ± φ) is the phase.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: (ωt ± φ) is the phase."
   },
   {
@@ -14171,7 +14171,7 @@
     "answer": "B",
     "correctText": "Mean position",
     "explanation": "Acceleration always points to the mean position. ",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Acceleration always points to the mean position."
   },
   {
@@ -14221,7 +14221,7 @@
     "answer": "B",
     "correctText": "At the mean/equilibrium position",
     "explanation": "Velocity is maximum at the mean position.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Velocity is maximum at the mean position."
   },
   {
@@ -14246,7 +14246,7 @@
     "answer": "B",
     "correctText": "At the extreme positions",
     "explanation": "Velocity is zero at the extremes.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Velocity is zero at the extremes."
   },
   {
@@ -14271,7 +14271,7 @@
     "answer": "C",
     "correctText": "Both A and B",
     "explanation": "Total energy = ½mω²A², depending on mass, frequency and amplitude.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Total energy = ½mω²A², depending on mass, frequency and amplitude."
   },
   {
@@ -14296,7 +14296,7 @@
     "answer": "C",
     "correctText": "Sine/Cosine wave",
     "explanation": "The displacement–time graph is sinusoidal.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: The displacement–time graph is sinusoidal."
   },
   {
@@ -14371,7 +14371,7 @@
     "answer": "B",
     "correctText": "Displacement",
     "explanation": "Restoring force is proportional to displacement.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Restoring force is proportional to displacement."
   },
   {
@@ -14396,7 +14396,7 @@
     "answer": "B",
     "correctText": "Vibration/Motion",
     "explanation": "Phase describes the state of vibration.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Phase describes the state of vibration."
   },
   {
@@ -14471,7 +14471,7 @@
     "answer": "A",
     "correctText": "ω = 2π / T",
     "explanation": "ω = 2π/T.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: ω = 2π/T."
   },
   {
@@ -14571,7 +14571,7 @@
     "answer": "B",
     "correctText": "Radians per second (rad/s)",
     "explanation": "ω is in rad/s.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: ω is in rad/s."
   },
   {
@@ -14646,7 +14646,7 @@
     "answer": "B",
     "correctText": "Initial phase at t = 0",
     "explanation": "Epoch is the initial phase at t = 0.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Epoch is the initial phase at t = 0."
   },
   {
@@ -14671,7 +14671,7 @@
     "answer": "B",
     "correctText": "Periodic frequency",
     "explanation": "The external force has its own periodic frequency.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: The external force has its own periodic frequency."
   },
   {
@@ -14746,7 +14746,7 @@
     "answer": "C",
     "correctText": "Maximum/Increases significantly",
     "explanation": "Amplitude becomes maximum at resonance.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Amplitude becomes maximum at resonance."
   },
   {
@@ -14896,7 +14896,7 @@
     "answer": "C",
     "correctText": "Above 20 kHz (or 20,000 Hz)",
     "explanation": "Ultrasonic means frequency above 20 kHz. ",
-    "difficulty": "hard",
+    "difficulty": "easy",
     "memoryTip": "💡 Wave Relationship: Velocity = Frequency × Wavelength (v = f · λ)."
   },
   {
@@ -15021,7 +15021,7 @@
     "answer": "A",
     "correctText": "Infrasound (<20 Hz)",
     "explanation": "Earthquakes generate infrasound.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Earthquakes generate infrasound."
   },
   {
@@ -15046,7 +15046,7 @@
     "answer": "C",
     "correctText": "Bat",
     "explanation": "Bats emit and hear ultrasound.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Wave Relationship: Velocity = Frequency × Wavelength (v = f · λ)."
   },
   {
@@ -15071,7 +15071,7 @@
     "answer": "B",
     "correctText": "They have a large energy content",
     "explanation": "Ultrasound carries large energy.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Wave Relationship: Velocity = Frequency × Wavelength (v = f · λ)."
   },
   {
@@ -15096,7 +15096,7 @@
     "answer": "B",
     "correctText": "Appreciable loss of energy",
     "explanation": "It travels far without appreciable energy loss. ",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Wave Relationship: Velocity = Frequency × Wavelength (v = f · λ)."
   },
   {
@@ -15146,7 +15146,7 @@
     "answer": "D",
     "correctText": "All of the above",
     "explanation": "Like sound, it can be reflected, refracted and absorbed.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Wave Relationship: Velocity = Frequency × Wavelength (v = f · λ)."
   },
   {
@@ -15171,7 +15171,7 @@
     "answer": "C",
     "correctText": "Both A and B",
     "explanation": "Both piezo-electric and magnetostriction generators produce ultrasound.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Wave Relationship: Velocity = Frequency × Wavelength (v = f · λ)."
   },
   {
@@ -15271,7 +15271,7 @@
     "answer": "B",
     "correctText": "Yes, it is true",
     "explanation": "The inverse (converse) effect is also true. ",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: The inverse (converse) effect is also true."
   },
   {
@@ -15321,7 +15321,7 @@
     "answer": "B",
     "correctText": "Metal plates",
     "explanation": "The crystal sits between two metal plates.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: The crystal sits between two metal plates."
   },
   {
@@ -15421,7 +15421,7 @@
     "answer": "A",
     "correctText": "Ferromagnetic rods (like iron or nickel)",
     "explanation": "Magnetostriction occurs in ferromagnetic rods like iron and nickel.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Magnetostriction occurs in ferromagnetic rods like iron and nickel."
   },
   {
@@ -15546,7 +15546,7 @@
     "answer": "B",
     "correctText": "Longitudinally",
     "explanation": "At resonance the rod vibrates longitudinally.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: At resonance the rod vibrates longitudinally."
   },
   {
@@ -15621,7 +15621,7 @@
     "answer": "B",
     "correctText": "Metabolic changes in brain tissue",
     "explanation": "MRS measures metabolic changes in brain tissue. ",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: MRS measures metabolic changes in brain tissue."
   },
   {
@@ -15696,7 +15696,7 @@
     "answer": "B",
     "correctText": "Band-pass or band-stop filters",
     "explanation": "pass or band-stop filters — They are band-pass or band-stop filters.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: pass or band-stop filters — They are band-pass or band-stop filters."
   },
   {
@@ -15746,7 +15746,7 @@
     "answer": "A",
     "correctText": "Acoustic resonance",
     "explanation": "String instrument bodies amplify sound by acoustic resonance.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Wave Relationship: Velocity = Frequency × Wavelength (v = f · λ)."
   },
   {
@@ -15771,7 +15771,7 @@
     "answer": "B",
     "correctText": "Destructive interference to cancel noise",
     "explanation": "Silencers cancel noise by destructive interference.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Silencers cancel noise by destructive interference."
   },
   {
@@ -15796,7 +15796,7 @@
     "answer": "B",
     "correctText": "Avoid or mitigate",
     "explanation": "Engineers avoid or mitigate resonance in structures. ",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Engineers avoid or mitigate resonance in structures."
   },
   {
@@ -15896,7 +15896,7 @@
     "answer": "B",
     "correctText": "Young's Modulus",
     "explanation": "Y is Young's modulus.",
-    "difficulty": "hard",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Y is Young's modulus."
   },
   {
@@ -15921,7 +15921,7 @@
     "answer": "A",
     "correctText": "Detection of flaws (cracks, blowholes) in metals",
     "explanation": "Ultrasound detects flaws like cracks and blowholes in metals.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Wave Relationship: Velocity = Frequency × Wavelength (v = f · λ)."
   },
   {
@@ -15946,7 +15946,7 @@
     "answer": "A",
     "correctText": "SOund Navigation And Ranging",
     "explanation": "SONAR = SOund Navigation And Ranging.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: SONAR = SOund Navigation And Ranging."
   },
   {
@@ -16046,7 +16046,7 @@
     "answer": "B",
     "correctText": "Soldering/Ultrasonic soldering",
     "explanation": "Joining with filler metal at low temperature is soldering.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Wave Relationship: Velocity = Frequency × Wavelength (v = f · λ)."
   },
   {
@@ -16096,7 +16096,7 @@
     "answer": "C",
     "correctText": "In the Megahertz (MHz) range (e.g., 2 MHz - 200 MHz)",
     "explanation": "200 MHz) — Medical scanners use MHz-range ultrasound.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Wave Relationship: Velocity = Frequency × Wavelength (v = f · λ)."
   },
   {
@@ -16171,7 +16171,7 @@
     "answer": "A",
     "correctText": "Reflection",
     "explanation": "Light bouncing back into the same medium is reflection.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Light bouncing back into the same medium is reflection."
   },
   {
@@ -16246,7 +16246,7 @@
     "answer": "C",
     "correctText": "All types of reflecting surfaces",
     "explanation": "The laws of reflection hold for all reflecting surfaces.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: The laws of reflection hold for all reflecting surfaces."
   },
   {
@@ -16346,7 +16346,7 @@
     "answer": "B",
     "correctText": "Refractive Index",
     "explanation": "The constant sin i / sin r is the refractive index.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Snell's Law: sin i / sin r = constant (n). When light enters a denser medium, it slows down & bends towards normal."
   },
   {
@@ -16371,7 +16371,7 @@
     "answer": "A",
     "correctText": "sin i / sin r = constant",
     "explanation": "Snell's law: sin i / sin r = constant.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Snell's Law: sin i / sin r = constant (n). When light enters a denser medium, it slows down & bends towards normal."
   },
   {
@@ -16446,7 +16446,7 @@
     "answer": "C",
     "correctText": "1",
     "explanation": "The refractive index of air/vacuum is taken as 1.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Snell's Law: sin i / sin r = constant (n). When light enters a denser medium, it slows down & bends towards normal."
   },
   {
@@ -16471,7 +16471,7 @@
     "answer": "B",
     "correctText": "Decreases",
     "explanation": "Higher refractive index means lower speed of light.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Snell's Law: sin i / sin r = constant (n). When light enters a denser medium, it slows down & bends towards normal."
   },
   {
@@ -16521,7 +16521,7 @@
     "answer": "B",
     "correctText": "Light must travel from denser to rarer medium",
     "explanation": "TIR needs light going from denser to rarer medium.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 2 TIR Rules: 1) Light must travel from Denser to Rarer medium; 2) Angle of incidence i > Critical angle c."
   },
   {
@@ -16571,7 +16571,7 @@
     "answer": "B",
     "correctText": "The light undergoes Total Internal Reflection",
     "explanation": "Beyond the critical angle, TIR occurs.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 2 TIR Rules: 1) Light must travel from Denser to Rarer medium; 2) Angle of incidence i > Critical angle c."
   },
   {
@@ -16596,7 +16596,7 @@
     "answer": "B",
     "correctText": "sin c = 1/n",
     "explanation": "sin c = 1/n.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 2 TIR Rules: 1) Light must travel from Denser to Rarer medium; 2) Angle of incidence i > Critical angle c."
   },
   {
@@ -16771,7 +16771,7 @@
     "answer": "C",
     "correctText": "Glass to water",
     "explanation": "Glass to water is denser to rarer, so TIR is possible.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 2 TIR Rules: 1) Light must travel from Denser to Rarer medium; 2) Angle of incidence i > Critical angle c."
   },
   {
@@ -16796,7 +16796,7 @@
     "answer": "B",
     "correctText": "2.0",
     "explanation": "n = 1/sin 30° = 2.0.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 2 TIR Rules: 1) Light must travel from Denser to Rarer medium; 2) Angle of incidence i > Critical angle c."
   },
   {
@@ -16871,7 +16871,7 @@
     "answer": "C",
     "correctText": "Perpendicular to the surface at the point of incidence",
     "explanation": "The normal is perpendicular to the surface at the point of incidence.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: The normal is perpendicular to the surface at the point of incidence."
   },
   {
@@ -16921,7 +16921,7 @@
     "answer": "B",
     "correctText": "Glass or transparent plastic",
     "explanation": "Optical fibers are made of glass or transparent plastic.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Optical fibers are made of glass or transparent plastic."
   },
   {
@@ -16996,7 +16996,7 @@
     "answer": "B",
     "correctText": "Lower than the core",
     "explanation": "Cladding index must be lower than the core's.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Snell's Law: sin i / sin r = constant (n). When light enters a denser medium, it slows down & bends towards normal."
   },
   {
@@ -17046,7 +17046,7 @@
     "answer": "C",
     "correctText": "Three layers (Core, Cladding, and Coating)",
     "explanation": "Core, cladding and coating: three layers.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Core, cladding and coating: three layers."
   },
   {
@@ -17071,7 +17071,7 @@
     "answer": "A",
     "correctText": "5 micrometers to 100 micrometers",
     "explanation": "Core diameter ranges from about 5 to 100 μm.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Core Principle: Core diameter ranges from about 5 to 100 μm."
   },
   {
@@ -17096,7 +17096,7 @@
     "answer": "B",
     "correctText": "Buffer coating or primary protection layer",
     "explanation": "The protective plastic layer is the buffer coating.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: The protective plastic layer is the buffer coating."
   },
   {
@@ -17146,7 +17146,7 @@
     "answer": "B",
     "correctText": "250 to 300 micrometers",
     "explanation": "The coated fiber is about 250–300 μm across.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Core Principle: The coated fiber is about 250–300 μm across."
   },
   {
@@ -17196,7 +17196,7 @@
     "answer": "C",
     "correctText": "Only one mode",
     "explanation": "A single mode fiber carries one mode. ",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: A single mode fiber carries one mode."
   },
   {
@@ -17221,7 +17221,7 @@
     "answer": "B",
     "correctText": "Extremely small core diameter (around 5um)",
     "explanation": "SMF has a very small core (~5 μm).",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Core Principle: SMF has a very small core (~5 μm)."
   },
   {
@@ -17296,7 +17296,7 @@
     "answer": "B",
     "correctText": "A large number of light paths or modes to travel through it",
     "explanation": "Multi-mode fibers carry many modes.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Multi-mode fibers carry many modes."
   },
   {
@@ -17321,7 +17321,7 @@
     "answer": "B",
     "correctText": "40 to 50 micrometers",
     "explanation": "Multi-mode core is about 40–50 μm.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Core Principle: Multi-mode core is about 40–50 μm."
   },
   {
@@ -17371,7 +17371,7 @@
     "answer": "A",
     "correctText": "Step-index and Graded-index fibers",
     "explanation": "index and Graded-index fibers — By index profile: step-index and graded-index. ",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Snell's Law: sin i / sin r = constant (n). When light enters a denser medium, it slows down & bends towards normal."
   },
   {
@@ -17396,7 +17396,7 @@
     "answer": "B",
     "correctText": "Remains uniform throughout the core and drops abruptly at the cladding interface",
     "explanation": "",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Snell's Law: sin i / sin r = constant (n). When light enters a denser medium, it slows down & bends towards normal."
   },
   {
@@ -17421,7 +17421,7 @@
     "answer": "A",
     "correctText": "Decreases continuously from the center axis towards the cladding interface",
     "explanation": "Gradedindex: index falls from the axis outward.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Snell's Law: sin i / sin r = constant (n). When light enters a denser medium, it slows down & bends towards normal."
   },
   {
@@ -17596,7 +17596,7 @@
     "answer": "B",
     "correctText": "Two bundles (one for illumination, one for camera imaging)",
     "explanation": "Two bundles: illumination and imaging.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Two bundles: illumination and imaging."
   },
   {
@@ -17646,7 +17646,7 @@
     "answer": "D",
     "correctText": "All of the above options",
     "explanation": "All listed fields use optical fibers.  Part 3: Interference of Light — Principles, Conditions & Fringes (Questions 61 - 90)",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: All listed fields use optical fibers."
   },
   {
@@ -17796,7 +17796,7 @@
     "answer": "B",
     "correctText": "The same frequency and a constant or zero phase difference",
     "explanation": "Coherent sources have the same frequency and constant phase difference.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Wave Relationship: Velocity = Frequency × Wavelength (v = f · λ)."
   },
   {
@@ -17846,7 +17846,7 @@
     "answer": "D",
     "correctText": "All of the above conditions",
     "explanation": "All the listed conditions are needed. ",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: All the listed conditions are needed."
   },
   {
@@ -17896,7 +17896,7 @@
     "answer": "B",
     "correctText": "A dark background to enhance contrast",
     "explanation": "A dark background gives better contrast.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: A dark background gives better contrast."
   },
   {
@@ -18121,7 +18121,7 @@
     "answer": "B",
     "correctText": "Wave nature",
     "explanation": "Interference shows light's wave nature.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Interference shows light's wave nature."
   },
   {
@@ -18171,7 +18171,7 @@
     "answer": "B",
     "correctText": "Phase difference = even multiple of pi (2n pi)",
     "explanation": "Bright fringe: phase difference 2nπ.",
-    "difficulty": "hard",
+    "difficulty": "normal",
     "memoryTip": "💡 Core Principle: Bright fringe: phase difference 2nπ."
   },
   {
@@ -18271,7 +18271,7 @@
     "answer": "C",
     "correctText": "Conservation of energy (energy is redistributed)",
     "explanation": "Energy is redistributed, not created or destroyed.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Energy is redistributed, not created or destroyed."
   },
   {
@@ -18296,7 +18296,7 @@
     "answer": "A",
     "correctText": "Thickness of the film and angle of incidence",
     "explanation": "Colors depend on film thickness and angle of incidence.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Colors depend on film thickness and angle of incidence."
   },
   {
@@ -18646,7 +18646,7 @@
     "answer": "A",
     "correctText": "Reflection gratings and Transmission gratings",
     "explanation": "Gratings are reflection or transmission type.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Gratings are reflection or transmission type."
   },
   {
@@ -18946,7 +18946,7 @@
     "answer": "B",
     "correctText": "Transverse wave",
     "explanation": "Light is a transverse wave.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Wave Relationship: Velocity = Frequency × Wavelength (v = f · λ)."
   },
   {
@@ -18996,7 +18996,7 @@
     "answer": "B",
     "correctText": "Plane-polarized or linearly polarized light",
     "explanation": "polarized or linearly polarized light — Single-plane vibration is plane (linearly) polarized light.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Wave Relationship: Velocity = Frequency × Wavelength (v = f · λ)."
   },
   {
@@ -19321,7 +19321,7 @@
     "answer": "B",
     "correctText": "Longitudinal waves",
     "explanation": "Sound is longitudinal, so it cannot be polarized. ",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Wave Relationship: Velocity = Frequency × Wavelength (v = f · λ)."
   },
   {
@@ -19521,7 +19521,7 @@
     "answer": "B",
     "correctText": "Photoelectrons",
     "explanation": "The emitted electrons are photoelectrons.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Einstein's Photoelectric Equation: Incident Photon Energy (hν) = Work Function (W₀) + Maximum KE (½mv²)."
   },
   {
@@ -19546,7 +19546,7 @@
     "answer": "B",
     "correctText": "Threshold frequency (v0)",
     "explanation": "The minimum frequency is the threshold frequency.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: The minimum frequency is the threshold frequency."
   },
   {
@@ -19596,7 +19596,7 @@
     "answer": "A",
     "correctText": "Threshold wavelength (lambda0)",
     "explanation": "The maximum wavelength is the threshold wavelength.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Wave Relationship: Velocity = Frequency × Wavelength (v = f · λ)."
   },
   {
@@ -19621,7 +19621,7 @@
     "answer": "B",
     "correctText": "Work Function (phi or W0)",
     "explanation": "The minimum energy to eject an electron is the work function. ",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: The minimum energy to eject an electron is the work function."
   },
   {
@@ -19646,7 +19646,7 @@
     "answer": "A",
     "correctText": "W0 = h v0",
     "explanation": "W0 = hν0.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Einstein's Photoelectric Equation: Incident Photon Energy (hν) = Work Function (W₀) + Maximum KE (½mv²)."
   },
   {
@@ -19721,7 +19721,7 @@
     "answer": "B",
     "correctText": "The frequency of incident light",
     "explanation": "KE_max depends on frequency, not intensity.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Frequency vs Intensity: Maximum KE and stopping potential depend ONLY on frequency, never on light intensity."
   },
   {
@@ -19746,7 +19746,7 @@
     "answer": "B",
     "correctText": "Intensity of incident light",
     "explanation": "Photoelectric current ∝ intensity.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Photoelectric Current: Number of emitted photoelectrons per second is directly proportional to INTENSITY."
   },
   {
@@ -19796,7 +19796,7 @@
     "answer": "A",
     "correctText": "hv = W0 + K.E. max",
     "explanation": "hν = W0 + KE_max.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Einstein's Photoelectric Equation: Incident Photon Energy (hν) = Work Function (W₀) + Maximum KE (½mv²)."
   },
   {
@@ -19821,7 +19821,7 @@
     "answer": "B",
     "correctText": "Intensity of light",
     "explanation": "Wave theory wrongly predicts KE depends on intensity.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Wave Relationship: Velocity = Frequency × Wavelength (v = f · λ)."
   },
   {
@@ -19871,7 +19871,7 @@
     "answer": "B",
     "correctText": "Ejection of electrons by incident photons",
     "explanation": "It works by photons ejecting electrons.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Einstein's Photoelectric Equation: Incident Photon Energy (hν) = Work Function (W₀) + Maximum KE (½mv²)."
   },
   {
@@ -19896,7 +19896,7 @@
     "answer": "D",
     "correctText": "All of the above options",
     "explanation": "All the listed uses apply.  Photoelectric Effect & Photons (Questions 151 – 200)",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Einstein's Photoelectric Equation: Incident Photon Energy (hν) = Work Function (W₀) + Maximum KE (½mv²)."
   },
   {
@@ -19921,7 +19921,7 @@
     "answer": "B",
     "correctText": "Photon",
     "explanation": "A photon is a packet of energy.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: A photon is a packet of energy."
   },
   {
@@ -19946,7 +19946,7 @@
     "answer": "B",
     "correctText": "E = hν",
     "explanation": "E = hν. ",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Einstein's Photoelectric Equation: Incident Photon Energy (hν) = Work Function (W₀) + Maximum KE (½mv²)."
   },
   {
@@ -19996,7 +19996,7 @@
     "answer": "B",
     "correctText": "Zero",
     "explanation": "The rest mass of a photon is zero.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Einstein's Photoelectric Equation: Incident Photon Energy (hν) = Work Function (W₀) + Maximum KE (½mv²)."
   },
   {
@@ -20021,7 +20021,7 @@
     "answer": "C",
     "correctText": "hν/c^2",
     "explanation": "Kinetic mass m = hν/c².",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Dimensional check: Write base equation first, then express in [M], [L], and [T]."
   },
   {
@@ -20046,7 +20046,7 @@
     "answer": "B",
     "correctText": "p = h/λ",
     "explanation": "p = h/λ.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Einstein's Photoelectric Equation: Incident Photon Energy (hν) = Work Function (W₀) + Maximum KE (½mv²)."
   },
   {
@@ -20121,7 +20121,7 @@
     "answer": "C",
     "correctText": "Neutral",
     "explanation": "Photons are electrically neutral.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Einstein's Photoelectric Equation: Incident Photon Energy (hν) = Work Function (W₀) + Maximum KE (½mv²)."
   },
   {
@@ -20196,7 +20196,7 @@
     "answer": "C",
     "correctText": "Photoelectrons",
     "explanation": "They are called photoelectrons.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Einstein's Photoelectric Equation: Incident Photon Energy (hν) = Work Function (W₀) + Maximum KE (½mv²)."
   },
   {
@@ -20246,7 +20246,7 @@
     "answer": "C",
     "correctText": "Metals, Non-metals, Liquids, and Gases",
     "explanation": "metals, Liquids, and Gases — Metals, non-metals, liquids and gases can all show it.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Einstein's Photoelectric Equation: Incident Photon Energy (hν) = Work Function (W₀) + Maximum KE (½mv²)."
   },
   {
@@ -20296,7 +20296,7 @@
     "answer": "B",
     "correctText": "Visible light",
     "explanation": "Alkali metals respond to visible light.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Einstein's Photoelectric Equation: Incident Photon Energy (hν) = Work Function (W₀) + Maximum KE (½mv²)."
   },
   {
@@ -20346,7 +20346,7 @@
     "answer": "B",
     "correctText": "Visible and Infra-red lights",
     "explanation": "red lights — Ordinary glass passes visible and infrared light.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: red lights — Ordinary glass passes visible and infrared light."
   },
   {
@@ -20371,7 +20371,7 @@
     "answer": "B",
     "correctText": "Emitter plate (C)",
     "explanation": "The cathode is the emitter plate.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Einstein's Photoelectric Equation: Incident Photon Energy (hν) = Work Function (W₀) + Maximum KE (½mv²)."
   },
   {
@@ -20396,7 +20396,7 @@
     "answer": "B",
     "correctText": "Positive Anode (A)",
     "explanation": "Photoelectrons go to the positive anode.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Photoelectrons go to the positive anode."
   },
   {
@@ -20421,7 +20421,7 @@
     "answer": "A",
     "correctText": "Increases linearly",
     "explanation": "Photoelectric current rises linearly with intensity.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Photoelectric Current: Number of emitted photoelectrons per second is directly proportional to INTENSITY."
   },
   {
@@ -20446,7 +20446,7 @@
     "answer": "B",
     "correctText": "Photoelectrons emitted per second",
     "explanation": "Current depends on photoelectrons emitted per second.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Photoelectric Current: Number of emitted photoelectrons per second is directly proportional to INTENSITY."
   },
   {
@@ -20471,7 +20471,7 @@
     "answer": "C",
     "correctText": "Saturation Current",
     "explanation": "Maximum current when all electrons reach the anode is saturation current.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Maximum current when all electrons reach the anode is saturation current."
   },
   {
@@ -20496,7 +20496,7 @@
     "answer": "B",
     "correctText": "Some photoelectrons reach plate A on their own due to K.E.",
     "explanation": "Some electrons reach A on their own kinetic energy. ",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Photoelectric Current: Number of emitted photoelectrons per second is directly proportional to INTENSITY."
   },
   {
@@ -20521,7 +20521,7 @@
     "answer": "B",
     "correctText": "Stopping potential or cut-off potential",
     "explanation": "off potential — It is the stopping (cut-off) potential.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Photoelectric Current: Number of emitted photoelectrons per second is directly proportional to INTENSITY."
   },
   {
@@ -20646,7 +20646,7 @@
     "answer": "B",
     "correctText": "Intensity of light",
     "explanation": "Current ∝ intensity.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Photoelectric Current: Number of emitted photoelectrons per second is directly proportional to INTENSITY."
   },
   {
@@ -20671,7 +20671,7 @@
     "answer": "C",
     "correctText": "Does not depend on the frequency",
     "explanation": "Saturation current is independent of frequency. ",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Photoelectric Current: Number of emitted photoelectrons per second is directly proportional to INTENSITY."
   },
   {
@@ -20746,7 +20746,7 @@
     "answer": "B",
     "correctText": "The minimum frequency below which photoelectric emission is not possible",
     "explanation": "Below the threshold frequency, emission is impossible.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Below the threshold frequency, emission is impossible."
   },
   {
@@ -20796,7 +20796,7 @@
     "answer": "B",
     "correctText": "Frequency of light (above threshold)",
     "explanation": "KE_max rises with frequency above threshold.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: KE_max rises with frequency above threshold."
   },
   {
@@ -20821,7 +20821,7 @@
     "answer": "C",
     "correctText": "Intensity of incident light",
     "explanation": "KE_max is independent of intensity.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: KE_max is independent of intensity."
   },
   {
@@ -20896,7 +20896,7 @@
     "answer": "B",
     "correctText": "The minimum energy required to detach an electron from the metal surface",
     "explanation": "Work function is the minimum energy to detach an electron.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Einstein's Photoelectric Equation: Incident Photon Energy (hν) = Work Function (W₀) + Maximum KE (½mv²)."
   },
   {
@@ -20921,7 +20921,7 @@
     "answer": "B",
     "correctText": "The maximum wavelength of incident light at which emission just begins",
     "explanation": "Threshold wavelength is the maximum λ at which emission begins.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Wave Relationship: Velocity = Frequency × Wavelength (v = f · λ)."
   },
   {
@@ -20971,7 +20971,7 @@
     "answer": "B",
     "correctText": "hν = hν_0 + 1/2 mv^2_max",
     "explanation": "hν = hν0 + ½mv²max.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Dimensional check: Write base equation first, then express in [M], [L], and [T]."
   },
   {
@@ -20996,7 +20996,7 @@
     "answer": "B",
     "correctText": "Work Function (Ф)",
     "explanation": "hν0 is the work function.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Einstein's Photoelectric Equation: Incident Photon Energy (hν) = Work Function (W₀) + Maximum KE (½mv²)."
   },
   {
@@ -21046,7 +21046,7 @@
     "answer": "B",
     "correctText": "Photoelectric cell",
     "explanation": "A photoelectric cell switches street lights.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: A photoelectric cell switches street lights."
   },
   {
@@ -21071,7 +21071,7 @@
     "answer": "D",
     "correctText": "All of the above",
     "explanation": "All the listed items are applications.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Einstein's Photoelectric Equation: Incident Photon Energy (hν) = Work Function (W₀) + Maximum KE (½mv²)."
   },
   {
@@ -21096,7 +21096,7 @@
     "answer": "B",
     "correctText": "Light meters",
     "explanation": "Light meters are used in cinema.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Light meters are used in cinema."
   },
   {
@@ -21121,7 +21121,7 @@
     "answer": "B",
     "correctText": "The fair complexion of skin",
     "explanation": "A beauty meter measures skin complexion.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Einstein's Photoelectric Equation: Incident Photon Energy (hν) = Work Function (W₀) + Maximum KE (½mv²)."
   },
   {
@@ -21196,7 +21196,7 @@
     "answer": "B",
     "correctText": "The degree of hotness or coldness of a body",
     "explanation": "Temperature measures the degree of hotness or coldness.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Temperature measures the degree of hotness or coldness."
   },
   {
@@ -21221,7 +21221,7 @@
     "answer": "B",
     "correctText": "Calorimeter",
     "explanation": "A calorimeter measures heat transferred.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: A calorimeter measures heat transferred."
   },
   {
@@ -21321,7 +21321,7 @@
     "answer": "B",
     "correctText": "0 °C",
     "explanation": "Water freezes at 0 °C. ",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Temperature Conversions: K = °C + 273.15 | °F = (9/5)°C + 32. Water freezes at 0°C (32°F, 273.15K)."
   },
   {
@@ -21346,7 +21346,7 @@
     "answer": "C",
     "correctText": "212 °F",
     "explanation": "Water boils at 212 °F.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Temperature Conversions: K = °C + 273.15 | °F = (9/5)°C + 32. Water freezes at 0°C (32°F, 273.15K)."
   },
   {
@@ -21521,7 +21521,7 @@
     "answer": "B",
     "correctText": "104 °F",
     "explanation": "40 × 9/5 + 32 = 104 °F.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Temperature Conversions: K = °C + 273.15 | °F = (9/5)°C + 32. Water freezes at 0°C (32°F, 273.15K)."
   },
   {
@@ -21546,7 +21546,7 @@
     "answer": "C",
     "correctText": "0 °C",
     "explanation": "32 °F = 0 °C.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Temperature Conversions: K = °C + 273.15 | °F = (9/5)°C + 32. Water freezes at 0°C (32°F, 273.15K)."
   },
   {
@@ -21571,7 +21571,7 @@
     "answer": "C",
     "correctText": "Kelvin scale",
     "explanation": "Kelvin is written without the degree symbol.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Kelvin is written without the degree symbol."
   },
   {
@@ -21646,7 +21646,7 @@
     "answer": "C",
     "correctText": "Kelvin scale",
     "explanation": "Kelvin is the SI unit.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Kelvin is the SI unit."
   },
   {
@@ -21671,7 +21671,7 @@
     "answer": "C",
     "correctText": "Absolute zero",
     "explanation": "−459.67 °F is absolute zero. ",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Core Principle: −459."
   },
   {
@@ -21696,7 +21696,7 @@
     "answer": "C",
     "correctText": "-273.15 °C",
     "explanation": "273.15 °C — Absolute zero = −273.15 °C.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Temperature Conversions: K = °C + 273.15 | °F = (9/5)°C + 32. Water freezes at 0°C (32°F, 273.15K)."
   },
   {
@@ -21721,7 +21721,7 @@
     "answer": "B",
     "correctText": "Heat depends on the size and material of the object, while temperature does not",
     "explanation": "",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Quick Recall: Heat depends on the size and material of the object, while temperature does not."
   },
   {
@@ -21796,7 +21796,7 @@
     "answer": "C",
     "correctText": "Three",
     "explanation": "Three modes: conduction, convection, radiation.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Three modes: conduction, convection, radiation."
   },
   {
@@ -22221,7 +22221,7 @@
     "answer": "C",
     "correctText": "Radiation",
     "explanation": "Radiation travels at the speed of light.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Radiation travels at the speed of light."
   },
   {
@@ -22321,7 +22321,7 @@
     "answer": "B",
     "correctText": "Formation of land and sea breezes",
     "explanation": "Land and sea breezes are convection.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Heat Modes: Conduction = Solid particle vibration | Convection = Fluid bulk movement | Radiation = EM waves through vacuum."
   },
   {
@@ -22396,7 +22396,7 @@
     "answer": "C",
     "correctText": "Conduction, convection, and radiation can all work together in many daily situations",
     "explanation": "",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Quick Recall: Conduction, convection, and radiation can all work together in many daily situations."
   },
   {
@@ -22471,7 +22471,7 @@
     "answer": "C",
     "correctText": "P1V1 = P2V2",
     "explanation": "P1V1 = P2V2.",
-    "difficulty": "hard",
+    "difficulty": "normal",
     "memoryTip": "💡 Gas Laws: Boyle (T const → P ∝ 1/V) | Charles (P const → V ∝ T) | Gay-Lussac (V const → P ∝ T)."
   },
   {
@@ -22521,7 +22521,7 @@
     "answer": "B",
     "correctText": "V1 / T1 = V2 / T2",
     "explanation": "V1/T1 = V2/T2.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Gas Laws: Boyle (T const → P ∝ 1/V) | Charles (P const → V ∝ T) | Gay-Lussac (V const → P ∝ T)."
   },
   {
@@ -22596,7 +22596,7 @@
     "answer": "C",
     "correctText": "P1 / T1 = P2 / T2",
     "explanation": "P1/T1 = P2/T2.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Gas Laws: Boyle (T const → P ∝ 1/V) | Charles (P const → V ∝ T) | Gay-Lussac (V const → P ∝ T)."
   },
   {
@@ -22896,7 +22896,7 @@
     "answer": "B",
     "correctText": "Strictly obeys all gas laws and perfect gas equations at all pressures and temperatures",
     "explanation": "Strictly obeys all gas laws and perfect gas equations at all pressures and temperatures — A perfect gas obeys all gas laws at all P and T.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Strictly obeys all gas laws and perfect gas equations at all pressures and temperatures — A perfect gas obeys all gas laws at all P and T."
   },
   {
@@ -23146,7 +23146,7 @@
     "answer": "B",
     "correctText": "Coefficient of thermal conductivity",
     "explanation": "K is the coefficient of thermal conductivity.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Heat Modes: Conduction = Solid particle vibration | Convection = Fluid bulk movement | Radiation = EM waves through vacuum."
   },
   {
@@ -23171,7 +23171,7 @@
     "answer": "B",
     "correctText": "Watt per meter-Kelvin (W/m·K) or W/m·°C",
     "explanation": "Kelvin (W/m·K) or W/m·°C — K is in W/m·K.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Kelvin (W/m·K) or W/m·°C — K is in W/m·K."
   },
   {
@@ -23296,7 +23296,7 @@
     "answer": "B",
     "correctText": "Temperature gradient",
     "explanation": "(T1 − T2)/L is the temperature gradient.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Heat Modes: Conduction = Solid particle vibration | Convection = Fluid bulk movement | Radiation = EM waves through vacuum."
   },
   {
@@ -23471,7 +23471,7 @@
     "answer": "B",
     "correctText": "50 °C",
     "explanation": "80 − 30 = 50 °C.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Core Principle: 80 − 30 = 50 °C."
   },
   {
@@ -23671,7 +23671,7 @@
     "answer": "A",
     "correctText": "Addition of oxygen",
     "explanation": "Traditional oxidation is addition of oxygen.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Shortcut: 'OIL RIG' — Oxidation Is Loss, Reduction Is Gain of electrons."
   },
   {
@@ -23696,7 +23696,7 @@
     "answer": "B",
     "correctText": "Loss of electrons",
     "explanation": "Electronic concept: oxidation is loss of electrons.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Remember: OIL = Oxidation Is Loss of electrons (Oxidation state increases)."
   },
   {
@@ -23721,7 +23721,7 @@
     "answer": "A",
     "correctText": "OIL RIG",
     "explanation": "OIL RIG: Oxidation Is Loss, Reduction Is Gain.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Shortcut: 'OIL RIG' — Oxidation Is Loss, Reduction Is Gain of electrons."
   },
   {
@@ -23821,7 +23821,7 @@
     "answer": "C",
     "correctText": "Addition of hydrogen",
     "explanation": "Traditional reduction is addition of hydrogen. ",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Shortcut: 'OIL RIG' — Oxidation Is Loss, Reduction Is Gain of electrons."
   },
   {
@@ -23846,7 +23846,7 @@
     "answer": "B",
     "correctText": "Gain of electrons",
     "explanation": "Reduction is gain of electrons.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Remember: RIG = Reduction Is Gain of electrons (Oxidation state decreases)."
   },
   {
@@ -23921,7 +23921,7 @@
     "answer": "C",
     "correctText": "Addition of oxygen",
     "explanation": "SO2 gains oxygen, so it is oxidized.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Shortcut: 'OIL RIG' — Oxidation Is Loss, Reduction Is Gain of electrons."
   },
   {
@@ -23946,7 +23946,7 @@
     "answer": "A",
     "correctText": "Removal of hydrogen",
     "explanation": "NH3 loses hydrogen, so it is oxidized.",
-    "difficulty": "hard",
+    "difficulty": "normal",
     "memoryTip": "💡 Remember: OIL = Oxidation Is Loss of electrons (Oxidation state increases)."
   },
   {
@@ -24021,7 +24021,7 @@
     "answer": "B",
     "correctText": "Simultaneously and dependently",
     "explanation": "Oxidation and reduction occur together. ",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Shortcut: 'OIL RIG' — Oxidation Is Loss, Reduction Is Gain of electrons."
   },
   {
@@ -24046,7 +24046,7 @@
     "answer": "B",
     "correctText": "Redox reactions",
     "explanation": "Combined reactions are redox reactions.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Shortcut: 'OIL RIG' — Oxidation Is Loss, Reduction Is Gain of electrons."
   },
   {
@@ -24071,7 +24071,7 @@
     "answer": "A",
     "correctText": "Oxidizing agent",
     "explanation": "A substance that is reduced is the oxidizing agent.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Shortcut: 'OIL RIG' — Oxidation Is Loss, Reduction Is Gain of electrons."
   },
   {
@@ -24096,7 +24096,7 @@
     "answer": "B",
     "correctText": "Loses electrons and gets oxidized",
     "explanation": "A reducing agent loses electrons and is oxidized.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: A reducing agent loses electrons and is oxidized."
   },
   {
@@ -24121,7 +24121,7 @@
     "answer": "A",
     "correctText": "Oxidized",
     "explanation": "An oxidizing agent oxidizes the other substance (while it is itself reduced).",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: An oxidizing agent oxidizes the other substance (while it is itself reduced)."
   },
   {
@@ -24146,7 +24146,7 @@
     "answer": "B",
     "correctText": "Redox reactions",
     "explanation": "Battery reactions are redox reactions.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Battery reactions are redox reactions."
   },
   {
@@ -24171,7 +24171,7 @@
     "answer": "A",
     "correctText": "Oxidation of iron",
     "explanation": "Rusting oxidizes iron.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Rusting oxidizes iron."
   },
   {
@@ -24196,7 +24196,7 @@
     "answer": "B",
     "correctText": "Rapid oxidation process",
     "explanation": "Combustion is rapid oxidation.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Combustion is rapid oxidation."
   },
   {
@@ -24221,7 +24221,7 @@
     "answer": "B",
     "correctText": "Complex series of redox reactions",
     "explanation": "Photosynthesis involves redox reactions. ",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Photosynthesis involves redox reactions."
   },
   {
@@ -24346,7 +24346,7 @@
     "answer": "B",
     "correctText": "Due to the presence of free moving ions",
     "explanation": "Free ions carry the current.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Free ions carry the current."
   },
   {
@@ -24396,7 +24396,7 @@
     "answer": "B",
     "correctText": "Ionic bonds",
     "explanation": "Electrolytes are mostly ionic.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Electrolytes are mostly ionic."
   },
   {
@@ -24421,7 +24421,7 @@
     "answer": "B",
     "correctText": "Covalent bonds",
     "explanation": "Non-electrolytes are mostly covalent. ",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Non-electrolytes are mostly covalent."
   },
   {
@@ -24446,7 +24446,7 @@
     "answer": "C",
     "correctText": "Acids, bases, and soluble salts",
     "explanation": "Acids, bases and soluble salts are electrolytes.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Acids, bases and soluble salts are electrolytes."
   },
   {
@@ -24546,7 +24546,7 @@
     "answer": "B",
     "correctText": "NaOH",
     "explanation": "NaOH is a strong base.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: NaOH is a strong base."
   },
   {
@@ -24596,7 +24596,7 @@
     "answer": "C",
     "correctText": "CH3COOH",
     "explanation": "CH3COOH is a weak acid.",
-    "difficulty": "hard",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: CH3COOH is a weak acid."
   },
   {
@@ -24621,7 +24621,7 @@
     "answer": "B",
     "correctText": "NH3",
     "explanation": "NH3 is a weak base. ",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: NH3 is a weak base."
   },
   {
@@ -24646,7 +24646,7 @@
     "answer": "C",
     "correctText": "C12H22O11 (Sucrose)",
     "explanation": "Sucrose is a non-electrolyte.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Sucrose is a non-electrolyte."
   },
   {
@@ -24746,7 +24746,7 @@
     "answer": "B",
     "correctText": "Ethyl alcohol",
     "explanation": "Ethyl alcohol is a non-electrolyte.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Ethyl alcohol is a non-electrolyte."
   },
   {
@@ -24771,7 +24771,7 @@
     "answer": "B",
     "correctText": "Low concentration of free moving ions",
     "explanation": "Few free ions mean poor conduction.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Few free ions mean poor conduction."
   },
   {
@@ -24796,7 +24796,7 @@
     "answer": "B",
     "correctText": "Directly proportional to the quantity of electricity passed",
     "explanation": "Mass liberated ∝ charge passed. ",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Core Principle: Mass liberated ∝ charge passed."
   },
   {
@@ -24821,7 +24821,7 @@
     "answer": "A",
     "correctText": "W = Z I t",
     "explanation": "W = ZIt.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Core Principle: W = ZIt."
   },
   {
@@ -24896,7 +24896,7 @@
     "answer": "B",
     "correctText": "Electrochemical equivalent (ECE)",
     "explanation": "Z is the electrochemical equivalent.",
-    "difficulty": "easy",
+    "difficulty": "hard",
     "memoryTip": "💡 Core Principle: Z is the electrochemical equivalent."
   },
   {
@@ -24971,7 +24971,7 @@
     "answer": "C",
     "correctText": "Ampere",
     "explanation": "Current is in amperes.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Current is in amperes."
   },
   {
@@ -24996,7 +24996,7 @@
     "answer": "B",
     "correctText": "Coulomb",
     "explanation": "Charge is in coulombs. ",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Charge is in coulombs."
   },
   {
@@ -25071,7 +25071,7 @@
     "answer": "B",
     "correctText": "One mole of electrons",
     "explanation": "1 Faraday is the charge on one mole of electrons.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Core Principle: 1 Faraday is the charge on one mole of electrons."
   },
   {
@@ -25096,7 +25096,7 @@
     "answer": "C",
     "correctText": "Chemical equivalent masses",
     "explanation": "Masses are proportional to chemical equivalent masses.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Core Principle: Masses are proportional to chemical equivalent masses."
   },
   {
@@ -25121,7 +25121,7 @@
     "answer": "B",
     "correctText": "Ratio of chemical equivalent weights",
     "explanation": "Masses are in the ratio of equivalent weights.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Core Principle: Masses are in the ratio of equivalent weights."
   },
   {
@@ -25171,7 +25171,7 @@
     "answer": "A",
     "correctText": "W1/W2 = E1/E2",
     "explanation": "W1/W2 = E1/E2. ",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Core Principle: W1/W2 = E1/E2."
   },
   {
@@ -25321,7 +25321,7 @@
     "answer": "B",
     "correctText": "Electrochemical deposition",
     "explanation": "They concern electrochemical deposition quantitatively.",
-    "difficulty": "normal",
+    "difficulty": "hard",
     "memoryTip": "💡 Core Principle: They concern electrochemical deposition quantitatively."
   },
   {
@@ -25346,7 +25346,7 @@
     "answer": "A",
     "correctText": "1.008",
     "explanation": "Equivalent weight of hydrogen ≈ 1.008. ",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Equivalent weight of hydrogen ≈ 1."
   },
   {
@@ -25371,7 +25371,7 @@
     "answer": "B",
     "correctText": "8.0",
     "explanation": "Equivalent weight of oxygen = 16/2 = 8.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Equivalent weight of oxygen = 16/2 = 8."
   },
   {
@@ -25396,7 +25396,7 @@
     "answer": "C",
     "correctText": "107.9",
     "explanation": "Silver's equivalent weight ≈ 107.9.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Silver's equivalent weight ≈ 107."
   },
   {
@@ -25496,7 +25496,7 @@
     "answer": "B",
     "correctText": "To prevent environmental rusting and improve appearance",
     "explanation": "Plating prevents rusting and improves appearance.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Plating prevents rusting and improves appearance."
   },
   {
@@ -25671,7 +25671,7 @@
     "answer": "B",
     "correctText": "Non-rechargeable and single-use",
     "explanation": "rechargeable and single-use — A primary cell is non-rechargeable.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: rechargeable and single-use — A primary cell is non-rechargeable."
   },
   {
@@ -25746,7 +25746,7 @@
     "answer": "B",
     "correctText": "Recharged multiple times by reversing the current",
     "explanation": "A secondary cell can be recharged.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: A secondary cell can be recharged."
   },
   {
@@ -25971,7 +25971,7 @@
     "answer": "B",
     "correctText": "To enhance mechanical properties like strength, hardness, and corrosion resistance",
     "explanation": "",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Quick Recall: To enhance mechanical properties like strength, hardness, and corrosion resistance."
   },
   {
@@ -26071,7 +26071,7 @@
     "answer": "B",
     "correctText": "Stainless steel",
     "explanation": "Stainless steel is a ferrous alloy.",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Stainless steel is a ferrous alloy."
   },
   {
@@ -26146,7 +26146,7 @@
     "answer": "B",
     "correctText": "Nichrome",
     "explanation": "Nichrome is used for heater filaments.  ",
-    "difficulty": "normal",
+    "difficulty": "easy",
     "memoryTip": "💡 Core Principle: Nichrome is used for heater filaments."
   }
 ]

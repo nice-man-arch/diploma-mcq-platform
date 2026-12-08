@@ -38,17 +38,9 @@ export function selectRandomQuestions({
       pool = pool.filter(q => unitSet.has(q.unit));
     }
 
-    // Filter by difficulty if specified
+    // Filter strictly by difficulty if specified (never mix other difficulty tiers)
     if (difficulty && difficulty !== 'all') {
-      const filteredByDiff = pool.filter(q => q.difficulty === difficulty);
-      // If we don't have enough questions of that specific difficulty, fall back gracefully
-      if (filteredByDiff.length >= totalCount) {
-        pool = filteredByDiff;
-      } else if (filteredByDiff.length > 0) {
-        // use available difficulty questions and pad with rest
-        const remainder = pool.filter(q => q.difficulty !== difficulty);
-        pool = [...shuffleArray(filteredByDiff), ...shuffleArray(remainder)];
-      }
+      pool = pool.filter(q => q.difficulty === difficulty);
     }
   }
 
