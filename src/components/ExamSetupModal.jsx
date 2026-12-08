@@ -1,6 +1,17 @@
 // src/components/ExamSetupModal.jsx
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { X, Check, Sliders, Timer, Zap } from 'lucide-react';
+
+const PREFS_STORAGE_KEY = 'diploma_exam_setup_prefs';
+
+function loadSavedPrefs() {
+  try {
+    const raw = localStorage.getItem(PREFS_STORAGE_KEY);
+    return raw ? JSON.parse(raw) : {};
+  } catch {
+    return {};
+  }
+}
 
 const UNITS = [
   { id: 1, name: "Unit 1: Units, Measurements & Vectors", count: 298 },
@@ -12,13 +23,29 @@ const UNITS = [
 ];
 
 export default function ExamSetupModal({ isOpen, onClose, onStartExam }) {
-  if (!isOpen) return null;
+  const [savedPrefs] = useState(() => loadSavedPrefs());
+  const [examType, setExamType] = useState(() => savedPrefs.examType || '70_marks');
+  const [difficulty, setDifficulty] = useState(() => savedPrefs.difficulty || 'all');
+  const [distractorMode, setDistractorMode] = useState(() => savedPrefs.distractorMode || 'challenger');
+  const [selectedUnits, setSelectedUnits] = useState(() =>
+    Array.isArray(savedPrefs.selectedUnits) && savedPrefs.selectedUnits.length > 0
+      ? savedPrefs.selectedUnits
+      : [1, 2, 3, 4, 5, 6]
+  );
+  const [isTimed, setIsTimed] = useState(() =>
+    typeof savedPrefs.isTimed === 'boolean' ? savedPrefs.isTimed : true
+  );
 
-  const [examType, setExamType] = useState('70_marks');
-  const [difficulty, setDifficulty] = useState('all');
-  const [distractorMode, setDistractorMode] = useState('challenger');
-  const [selectedUnits, setSelectedUnits] = useState([1, 2, 3, 4, 5, 6]);
-  const [isTimed, setIsTimed] = useState(true);
+  useEffect(() => {
+    try {
+      localStorage.setItem(
+        PREFS_STORAGE_KEY,
+        JSON.stringify({ examType, difficulty, distractorMode, selectedUnits, isTimed })
+      );
+    } catch {}
+  }, [examType, difficulty, distractorMode, selectedUnits, isTimed]);
+
+  if (!isOpen) return null;
 
   const toggleUnit = (unitId) => {
     if (selectedUnits.includes(unitId)) {
